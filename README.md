@@ -1,24 +1,28 @@
 ## Hi, I'm Deevanshu 👋
 
-I'm an independent developer working on AI and machine learning. I build practical AI tools in Python, from assistants that use large language models to projects that train and ship models.
+3rd-year Computer Science student in Punjab, India. I build AI apps in Python that run on your own machine: a voice assistant that works offline, and a wardrobe app that turns photos of your clothes into outfits.
 
-- 🔨 **Working on:** AI assistants, LLM apps and machine learning projects
-- 🌱 **Exploring:** model training, AI agents and putting models into real products
-- 🤝 **Open to:** freelance work and collaborations on AI, ML and Python projects
-- 📫 **Contact:** open an issue on any of my repos
+- 🔨 **Working on:** Wardro, an AI outfit recommender
+- 🌱 **Learning:** model training, AI agents, and shipping models inside real products
+- 🎯 **Looking for:** AI/ML and data internships
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/deevanshu-garg)
 
 ### Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [J.A.R.V.I.S](https://github.com/CodingKhiladi/J.A.R.V.I.S) | Voice assistant in the browser with built-in skills and Claude for open questions | Python, FastAPI, Claude API, JavaScript |
+| [Wardro](https://github.com/CodingKhiladi/wardro) | Photograph your clothes, hang them on a virtual rack and get outfits scored on colour harmony, formality and weather. Before you buy something, it counts how many new outfits it would add. | Python, FastAPI, Gemini vision, rembg, JavaScript |
+| [J.A.R.V.I.S](https://github.com/CodingKhiladi/J.A.R.V.I.S) | Offline voice assistant: "Hey Jarvis" wake word, on-device Whisper speech recognition, device control and a local AI brain through Ollama, with Claude as an optional cloud brain. | Python, faster-whisper, Ollama, JavaScript |
 
-More AI and ML projects are on the way.
+<a href="https://github.com/CodingKhiladi/wardro"><img src="https://raw.githubusercontent.com/CodingKhiladi/wardro/main/docs/rack.png" width="640" alt="Wardro's clothes rack"></a>
 
 ### Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
