@@ -11,8 +11,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Wardro](https://github.com/CodingKhiladi/wardro) | Photograph your clothes, hang them on a virtual rack and get outfits scored on colour harmony, formality and weather. Before you buy something, it counts how many new outfits it would add. | Python, FastAPI, Gemini vision, rembg, JavaScript |
-| [J.A.R.V.I.S](https://github.com/CodingKhiladi/J.A.R.V.I.S) | Offline voice assistant: "Hey Jarvis" wake word, on-device Whisper speech recognition, device control and a local AI brain through Ollama, with Claude as an optional cloud brain. | Python, faster-whisper, Ollama, JavaScript |
+| [Wardro](https://github.com/CodingKhiladi/wardro) | Photograph your clothes, hang them on a virtual rack and get outfits scored on colour harmony, formality and weather. Before you buy something, it counts how many new outfits it would add. An offline category classifier (96% on held-out photos) works without any API key. | Python, FastAPI, ONNX Runtime, Gemini vision, rembg, JavaScript |
+| [J.A.R.V.I.S](https://github.com/CodingKhiladi/J.A.R.V.I.S) | Offline voice assistant: "Hey Jarvis" wake word, on-device Whisper speech recognition, device control and a local AI brain through Ollama, with an agent mode that edits files and runs commands only after you say yes. Claude is an optional cloud brain. | Python, faster-whisper, Ollama, JavaScript |
 
 <a href="https://github.com/CodingKhiladi/wardro"><img src="https://raw.githubusercontent.com/CodingKhiladi/wardro/main/docs/rack.png" width="640" alt="Wardro's clothes rack"></a>
 
